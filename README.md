@@ -1,26 +1,48 @@
 # BR34KSPAM
 
-**Cyber-Café · TrimUI Brick Pro · NextUI tg5040**
+**A two-lane sampler and sequencer for TrimUI Brick Pro · NextUI tg5040 · Cyber-Café**
 
-[Download v0.3.0](https://github.com/cybrcafe/br34kspam/releases/tag/v0.3.0)
+[**Download v0.3.0**](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.0/BR34KSPAM-0.3.0-NextUI.zip) · [Install on your card](docs/install.md) · [Play your first break](docs/first-break.md) · [Controls](docs/controls.md)
 
-Hold a slice, hit a shoulder and jump to a new part of the break. Push one stick for a roll and the other for distortion. Let go to drop back into the groove.
+Keep a drum break running under one thumb. Hold a slice and hit a shoulder to jump across the waveform. Use the other lane to cut up a guitar riff, stretch a loop across two bars or turn a fork scraping a bowl into a backbeat.
 
-BR34KSPAM turns a TrimUI Brick Pro running NextUI into a two-lane sampler and sequencer. Keep the drums moving while you chop a guitar, play a second loop at half the step rate or punch in a hit from the kitchen. Add 8-bit leads, chords, pads and noise, then arrange your patterns into a song.
+![BR34KSPAM Live in the Oxide skin, playing Ratchet 175 at 170 BPM with slices 1 through 4 on the pads](docs/images/live.webp)
 
-**131 sounds** · 45 recorded drum breaks, 20 Kitchen Sink loops, 16 kitchen Foley hits, 29 Metal Guitar clips and 21 Industrial clips. Bring your own PCM WAVs too.
+## Play in four moves
 
-### Pick one download
+1. Start with the volume low. Open **BR34KSPAM** and press **Start** in Live.
+2. Hold **R2** and tap **↑ / ↓** to browse breaks or **← / →** for tempo. Release **R2**.
+3. Tap **Select** for Chop. Tap **L1**, then hold **A** for slice 1. Keep **A** down and tap **L2** to jump to slice 5.
+4. Release **A**. Push the right stick right for a roll, then let it spring back to hear the beat again.
 
-- **BR34KSPAM-0.3.0-NextUI.zip** for a manual install with a Synths shortcut. Open INSTALL.txt first. Keep an existing SYNTH dispatcher.
-- **BR34KSPAM.pak.zip** for Tools. Extract the contents into `Tools/tg5040/BR34KSPAM.pak/` on a backed-up card.
-- **BR34KSPAM-0.3.0-source.zip** contains the corresponding application source and licenses.
+Use **Menu → Save** to keep the session. Exit to NextUI before putting the Brick to sleep.
 
-Start with the volume low. Press **Start** to play, **Select** to enter Chop, then **L1 + A** for slice 1. Keep A held and tap **L2** for slice 5. **Menu → Save** stores your session. Exit to NextUI before putting the device to sleep. This edition uses a separate save folder. Keep older projects with their matching bank.
+## Make a track
 
-Built on LOAF BREAKER and CHOPPAH. Drum samples by Spencer Tweedy’s Drumprints and credited contributors. See CREDITS.txt and Sounds/Drum-Loops.tsv for recording credits, edits and licenses.
+| Guide | What you’ll do |
+| --- | --- |
+| [Your first break](docs/first-break.md) | Read the waveform, jump between banks and play a fill. |
+| [Build a Kitchen Sink loop](docs/kitchen-loop.md) | Layer Tine Rasp over drums, pitch one cut down and write a four-hit pattern. |
+| [Controller reference](docs/controls.md) | Find all 16 pads, both stick maps, recording controls and the four 8-bit voices. |
+| [WAVs, saves and troubleshooting](docs/samples.md) | Add your own clips, keep projects linked and recover a quiet lane. |
 
-## Verification
+The **131 sounds** include 45 recorded drum breaks, 20 Kitchen Sink loops, 16 kitchen Foley hits, 29 Metal Guitar clips and 21 Industrial clips. Add 8-bit leads, chords, pads and noise, then arrange patterns into a song.
+
+## Pick one install
+
+| Download | Where it goes |
+| --- | --- |
+| [BR34KSPAM-0.3.0-NextUI.zip](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.0/BR34KSPAM-0.3.0-NextUI.zip) | Manual install with a **Synths** shortcut. Read `INSTALL.txt` first and keep any existing SYNTH dispatcher. |
+| [BR34KSPAM.pak.zip](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.0/BR34KSPAM.pak.zip) | **Tools** only. Extract the contents into `Tools/tg5040/BR34KSPAM.pak/` on a backed-up card. |
+
+Follow the [installation guide](docs/install.md) for exact paths and updates. This edition uses a separate save folder. Keep older projects with their matching bank.
+
+[Release notes](https://github.com/cybrcafe/br34kspam/releases/tag/v0.3.0) · [Application source and licenses](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.0/BR34KSPAM-0.3.0-source.zip) · [SHA256SUMS.txt](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.0/SHA256SUMS.txt)
+
+Built on LOAF BREAKER and CHOPPAH. Drum recordings include Spencer Tweedy’s Drumprints. See `CREDITS.txt` and `Sounds/Drum-Loops.tsv` in the Pak for contributors, recording details, edits and licenses.
+
+<details>
+<summary>Verify the downloads</summary>
 
 Run `sha256sum -c SHA256SUMS.txt` beside the three release archives, or check the digest for the archive you chose.
 
@@ -29,3 +51,5 @@ Run `sha256sum -c SHA256SUMS.txt` beside the three release archives, or check th
 eb0c0be24bddec3e7b46b863c60819c35c5dde90bb26c7256968a67e8492f652  BR34KSPAM-0.3.0-source.zip
 f522dc99c3b3799bc40624ecf5b8fe58ef3e12f379e1f4fd0469a45c76de7cd0  BR34KSPAM.pak.zip
 ```
+
+</details>
