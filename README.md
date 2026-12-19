@@ -41,6 +41,14 @@ Follow the [installation guide](docs/install.md) for exact paths and updates. Th
 
 Built on LOAF BREAKER and CHOPPAH. Drum recordings include Spencer Tweedy’s Drumprints. See `CREDITS.txt` and `Sounds/Drum-Loops.tsv` in the Pak for contributors, recording details, edits and licenses.
 
+## A note about the guitar samples
+
+The guitar samples in BR34KSPAM are AI-generated placeholders I made locally on my own GPU. I’m working on replacing them with real recordings. I can’t just chop up songs I love and ship them with the app without permission, so I used placeholders for now.
+
+If you play guitar and want to contribute, send me something you recorded and can give me permission to include in BR34KSPAM. Chugs, riffs, weird noises, whatever you think would be fun to chop up. I’d love to hear it and credit you if I use it.
+
+I’d like to get all the AI-generated samples out of the app if I can. I made BR34KSPAM for humans to do human things.
+
 <details>
 <summary>Verify the downloads</summary>
 
