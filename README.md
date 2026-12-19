@@ -28,6 +28,12 @@ Use **Menu → Save** to keep the session. Exit to NextUI before putting the Bri
 
 The **131 sounds** include 45 recorded drum breaks, 20 Kitchen Sink loops, 16 kitchen Foley hits, 29 Metal Guitar clips and 21 Industrial clips. Add 8-bit leads, chords, pads and noise, then arrange patterns into a song.
 
+## In development
+
+The private Brick build adds named song saves. Use **Songs** to start a new song, save a named copy, or scroll through and load your saved songs. Saves stay on the Brick and use your existing sample library. This build also adds selectable 8-bit arpeggios, chord progressions, and adjustable delay and reverb.
+
+The public **v0.3.0** download below does not include these features.
+
 ## Pick one install
 
 | Download | Where it goes |
