@@ -2,11 +2,15 @@
 
 **A two-lane sampler and sequencer for TrimUI Brick Pro · NextUI tg5040 · Cyber-Café**
 
-[**Download v0.3.28**](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/BR34KSPAM-0.3.28-NextUI.zip) · [Install on your card](docs/install.md) · [Play your first break](docs/first-break.md) · [Controls](docs/controls.md)
+[**Download v0.3.30**](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/BR34KSPAM-0.3.30-NextUI.zip) · [Install on your card](docs/install.md) · [Play your first break](docs/first-break.md) · [Controls](docs/controls.md)
 
 Keep a drum break running under one thumb. Hold a slice and hit a shoulder to jump across the waveform. Use the other lane to cut up a guitar riff, stretch a loop across two bars or turn a fork scraping a bowl into a backbeat.
 
 ![BR34KSPAM Live in the Oxide skin, playing Ratchet 175 at 170 BPM with slices 1 through 4 on the pads](docs/images/live.webp)
+
+## Make a pattern variation
+
+Stop playback and disarm recording. In **Live** or **Pattern**, choose **Menu → Patterns**. Press **A** to copy, move **Right** to an empty slot, then press **A** to paste. Empty slots start silent. **Cut** and **Delete** keep the slot numbering intact. Back up songs before updating. Reopen new assignments in 0.3.30 or later.
 
 ## Build a song by genre
 
@@ -60,7 +64,7 @@ Use **Menu → Save** to keep the session. Exit to NextUI before putting the Bri
 
 ## Make a track
 
-The linked tutorials show v0.3.0. Use the included v0.3.28 guide for current controls.
+The linked tutorials show v0.3.0. Use the included v0.3.30 guide for current controls.
 
 | Guide | What you’ll do |
 | --- | --- |
@@ -75,12 +79,12 @@ The **304 sounds** include 45 recorded drum breaks, 113 Arranged breaks, 48 Brea
 
 | Download | Where it goes |
 | --- | --- |
-| [BR34KSPAM-0.3.28-NextUI.zip](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/BR34KSPAM-0.3.28-NextUI.zip) | Manual install with a **Synths** shortcut. Read `INSTALL.txt` first and keep any existing SYNTH dispatcher. |
-| [BR34KSPAM.pak.zip](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/BR34KSPAM.pak.zip) | **Tools** only. Extract the contents into `Tools/tg5040/BR34KSPAM.pak/` on a backed-up card. |
+| [BR34KSPAM-0.3.30-NextUI.zip](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/BR34KSPAM-0.3.30-NextUI.zip) | Manual install with a **Synths** shortcut. Read `INSTALL.txt` first and keep any existing SYNTH dispatcher. |
+| [BR34KSPAM.pak.zip](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/BR34KSPAM.pak.zip) | **Tools** only. Extract the contents into `Tools/tg5040/BR34KSPAM.pak/` on a backed-up card. |
 
 Follow the [installation guide](docs/install.md) for exact paths and updates. Both installs share the same save folder. Earlier profiles stay on the card.
 
-[Release notes](https://github.com/cybrcafe/br34kspam/releases/tag/v0.3.28) · [Application source and licenses](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/BR34KSPAM-0.3.28-source.zip) · [SHA256SUMS.txt](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/SHA256SUMS.txt)
+[Release notes](https://github.com/cybrcafe/br34kspam/releases/tag/v0.3.30) · [Application source and licenses](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/BR34KSPAM-0.3.30-source.zip) · [SHA256SUMS.txt](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/SHA256SUMS.txt)
 
 Built on LOAF BREAKER and CHOPPAH. Drum recordings include Spencer Tweedy’s Drumprints. See `CREDITS.txt` and `Sounds/Drum-Loops.tsv` in the Pak for contributors, recording details, edits and licenses.
 
@@ -98,9 +102,9 @@ I’d like to get all the AI-generated samples out of the app if I can. I made B
 Run `sha256sum -c SHA256SUMS.txt` beside the three release archives, or check the digest for the archive you chose.
 
 ```
-25a3e97e93b28e0901e39afc9886317e261a38b3e890169faf220d83a44eb73c  BR34KSPAM-0.3.28-NextUI.zip
-1a0e59ca79a75b1e55f653619c0044031ff90dae5f1f48da88a8079c49835489  BR34KSPAM-0.3.28-source.zip
-debeda6c843b017d5909e0ac28c4dacdf2ad4fffca31560237f72513458570fa  BR34KSPAM.pak.zip
+420d62a37b18071565ed749b61bce3374d1f2669f91e4e43ab7d81630a6fc5c9  BR34KSPAM-0.3.30-NextUI.zip
+2670b552c8517c07da10d6d7d3f8fe8715f123ced7feda3721db48b176ef2741  BR34KSPAM-0.3.30-source.zip
+e3f4818d7d15a37974e53515c9fb6470c182cf18274292aa8eaefabf2bc49158  BR34KSPAM.pak.zip
 ```
 
 </details>

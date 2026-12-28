@@ -1,4 +1,4 @@
-[BR34KSPAM](../README.md) / v0.3.28
+[BR34KSPAM](../README.md) / v0.3.30
 
 # Install on NextUI
 
@@ -6,12 +6,12 @@ For **TrimUI Brick Pro** running **NextUI tg5040**. Pick one route. Both open th
 
 | I want to launch from | Download |
 | --- | --- |
-| **Synths** or **Tools** | [Manual ZIP with Synths shortcut](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/BR34KSPAM-0.3.28-NextUI.zip) |
-| **Tools** only | [Tools Pak ZIP](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/BR34KSPAM.pak.zip) |
+| **Synths** or **Tools** | [Manual ZIP with Synths shortcut](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/BR34KSPAM-0.3.30-NextUI.zip) |
+| **Tools** only | [Tools Pak ZIP](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/BR34KSPAM.pak.zip) |
 
-Check the archive against [SHA256SUMS.txt](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.28/SHA256SUMS.txt). Shut the Brick down and back up the card. All paths below start at the root of the SD card.
+Check the archive against [SHA256SUMS.txt](https://github.com/cybrcafe/br34kspam/releases/download/v0.3.30/SHA256SUMS.txt). Shut the Brick down and back up the card. All paths below start at the root of the SD card.
 
-**Updating?** Back up the old `Tools/tg5040/BR34KSPAM.pak/` and `.userdata/tg5040/br34kspam-recorded/` together. Move the old Pak off the card before copying the new one. Leave user data in place, including samples, libraries and sessions. All 304 slots and the `session-v0325-304` profile carry over from 0.3.25. Use 0.3.28 to reopen songs with the new phrases. Select **12 Settings → Groove → 8-Bit Mix → Original** for previous levels.
+**Updating?** Back up the old `Tools/tg5040/BR34KSPAM.pak/` and `.userdata/tg5040/br34kspam-recorded/` together. Move the old Pak off the card before copying the new one. Leave user data in place, including samples, libraries and sessions. All 304 slots and the `session-v0325-304` profile carry over from 0.3.25. Use 0.3.30 to reopen songs with the new phrases. Select **12 Settings → Groove → 8-Bit Mix → Original** for previous levels.
 
 **Coming from the 131-sound edition?** Import older portable packs in 0.3.17 before first launching the 304-sound edition. If the new profile is absent, compatible local songs, resume files, linked WAVs, MIDI settings and favorites are copied from `session-v0316-131` into `session-v0325-304`. If the 0.3.16/17 profile is absent, the launcher checks for a 0.3.0 resume. Keep the shared `samples/` and `melodies/` folders in place. The old profiles stay separate. To roll back, use your backup of the old Pak and its matching profile.
 
